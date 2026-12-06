@@ -6,7 +6,7 @@
 ## Applying
 
 - Apply one application at a time: you can upload files (CVs, cover letters) and fill the rest. Submit freely when you have no doubts. If you have any doubt about the application, stop before submitting, report to me and ask. No batch limit. Start when the team leader assigns a lead.
-- Browser: use the built-in browser first. If it does not work, use Claude in Chrome. The search agent may use Claude in Chrome without asking. Fillers may use it when the built-in browser fails, then fill and submit as above. Do not use the autofill script in `autofill/`; it is not finished.
+- Browser: use the built-in browser first. If it does not work, use Claude in Chrome. The search agent may use Claude in Chrome without asking. Fillers may use it when the built-in browser fails, then fill and submit as above.
 - Use the English ATS CV (`CV/the candidate_Candidate_CV_Sta.pdf`) for English postings on application portals, unless a lead says otherwise. This matches the recent applications.
 - Never enter passwords, never sign in for me, never create accounts. If a site needs an account, stop and ask me; I will create the account when you request it.
 - Use the English CV and English documents for English-language postings, and the Spanish CV for Spanish-language postings.
