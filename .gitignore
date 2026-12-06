@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Private candidate data (never commit)
+data/profile.json
+data/applications.csv
+data/job_leads.csv
+data/salary_expectations.md
+autofill/profile.local.json
+CV/
+CL/
+self-analysis/
+portfolio/
+*.pdf
+*.docx
+images/profile_picture.*
+
+# Office lock files
+~$*

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Sample Job Application Form</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 2rem auto;
+        max-width: 760px;
+      }
+
+      label {
+        display: block;
+        font-weight: 600;
+        margin-top: 1rem;
+      }
+
+      input,
+      select,
+      textarea {
+        box-sizing: border-box;
+        margin-top: 0.25rem;
+        padding: 0.5rem;
+        width: 100%;
+      }
+
+      button {
+        margin-top: 1.5rem;
+        padding: 0.6rem 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Sample Job Application</h1>
+    <p>This form is only for testing the local autofill script.</p>
+
+    <form>
+      <label for="first-name">First name</label>
+      <input id="first-name" name="firstName" autocomplete="given-name">
+
+      <label for="last-name">Last name</label>
+      <input id="last-name" name="lastName" autocomplete="family-name">
+
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" autocomplete="email">
+
+      <label for="phone">Phone number</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel">
+
+      <label for="city">City</label>
+      <input id="city" name="city" autocomplete="address-level2">
+
+      <label for="country">Country</label>
+      <select id="country" name="country">
+        <option value="">Select one</option>
+        <option>Spain</option>
+        <option>Portugal</option>
+        <option>United Kingdom</option>
+      </select>
+
+      <label for="linkedin">LinkedIn profile</label>
+      <input id="linkedin" name="linkedin" type="url">
+
+      <label for="github">GitHub profile</label>
+      <input id="github" name="github" type="url">
+
+      <label for="work-auth">Are you authorized to work in this country?</label>
+      <select id="work-auth" name="workAuthorization">
+        <option value="">Select one</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <label for="sponsorship">Will you now or in the future require visa sponsorship?</label>
+      <select id="sponsorship" name="requiresSponsorship">
+        <option value="">Select one</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <label for="salary">Salary expectation</label>
+      <input id="salary" name="salaryExpectation">
+
+      <label for="why">Why are you interested in this role?</label>
+      <textarea id="why" name="whyInterested" rows="4"></textarea>
+
+      <label for="resume">Resume / CV</label>
+      <input id="resume" name="resume" type="file">
+
+      <button type="button">Disabled sample submit</button>
+    </form>
+  </body>
+</html>

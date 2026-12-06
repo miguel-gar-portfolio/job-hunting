@@ -1,0 +1,125 @@
+{
+  "personal": {
+    "first_name": "Jane",
+    "last_name": "Example",
+    "full_name": "Jane Example",
+    "email": "jane.example@example.com",
+    "phone": "+00 000 000 000",
+    "nationality": "[nationality]",
+    "date_of_birth": "YYYY-MM-DD"
+  },
+  "location": {
+    "address": "[street address]",
+    "city": "[city]",
+    "state": "[region]",
+    "postal_code": "[postal code]",
+    "country": "[country]",
+    "willing_to_relocate": true,
+    "relocation_countries": "any"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/[profile]",
+    "github": "https://github.com/[user]/[repo]",
+    "portfolio": "https://github.com/[user]/[repo]"
+  },
+  "job_preferences": {
+    "work_authorization_by_region": {
+      "eu": "[yes/no, with reason]",
+      "switzerland": "[yes/no, with reason]",
+      "uk": "[yes/no, with reason]",
+      "usa": "[yes/no, with reason]"
+    },
+    "notice_period": "[e.g. 2 weeks]",
+    "available_start_date": "[e.g. anytime after notice period]",
+    "remote_preference": "[e.g. Hybrid]",
+    "salary_expectation": 0,
+    "salary_currency": "EUR",
+    "contract_types": "any",
+    "willing_to_travel": true,
+    "driving_licence": false
+  },
+  "experience": {
+    "current_title": "[current job title]",
+    "current_employer": "[current employer]",
+    "current_start_date": "YYYY-MM",
+    "currently_employed": true,
+    "total_years_experience": 0,
+    "current_salary": 0,
+    "python_years_experience": 0,
+    "sql_years_experience": 0
+  },
+  "education": [
+    {
+      "degree": "[degree]",
+      "institution": "[institution]",
+      "start_year": 0000,
+      "end_year": 0000,
+      "grade": "[grade, if known]"
+    }
+  ],
+  "languages": {
+    "english": "[level]",
+    "english_certificate": "[certificate, if any]",
+    "spanish": "[level]",
+    "french": "[level]"
+  },
+  "skills": [
+    "Python",
+    "SQL",
+    "[add the skills you have used at work]"
+  ],
+  "documents": {
+    "cv_english": "CV/[name]_CV_EN.pdf",
+    "cv_spanish": "CV/[name]_CV_ES.pdf",
+    "cover_letter_template": "templates/cover_letter/cover_letter_template.md"
+  },
+  "answers": {
+    "question_bank": {
+      "_note": "Standard answers reused by the application filler. Fill these in once; the filler checks here before asking the candidate.",
+      "working_status": "[e.g. currently employed; notice period 2 weeks]",
+      "criminal_record_or_proceedings": "[answer]",
+      "non_compete_or_restrictive_covenant": "[answer]",
+      "references": "[answer, and where referees can be listed]",
+      "open_questions": []
+    }
+  },
+  "voluntary_disclosures": {
+    "gender": "[prefer not to say, or as you choose]",
+    "disability": "[answer]",
+    "veteran_status": "[answer]"
+  },
+  "application_settings": {
+    "source_note": "Structured settings used by the application filler. Rules that need judgement stay in agent/roles/application_filler.md.",
+    "submission": {
+      "submit_when_no_doubts": true,
+      "ask_team_leader_or_candidate_on_doubt": true,
+      "one_application_at_a_time": true
+    },
+    "accounts": {
+      "may_create_accounts": false,
+      "may_sign_in_for_candidate": false,
+      "may_type_passwords": false,
+      "account_creation_by": "the candidate, on request",
+      "optional_cookies": "reject where a reject option exists; otherwise accept necessary only"
+    },
+    "cv_files": {
+      "english_ats_default": "CV/[name]_CV_EN.pdf",
+      "spanish_default": "CV/[name]_CV_ES.pdf",
+      "english_postings": "English ATS CV unless the lead says otherwise",
+      "spanish_postings": "Spanish CV"
+    },
+    "salary": {
+      "country_reference_file": "data/salary_expectations.md",
+      "posted_range_rule": "when a form asks for a salary and the posting gives a range, enter the lowest figure of that range",
+      "stop_line_rule": "never accept an offer or application that pays below the minimum in data/salary_expectations.md"
+    },
+    "hard_filters": {
+      "max_experience_years_skip_at_or_above": 4,
+      "languages_accepted": ["[language 1]", "[language 2]"],
+      "freshness_weeks_default": 3
+    },
+    "skills_known_not_daily": [],
+    "recruiting_data_visibility": "widest option",
+    "answer_language": "match the posting: answer English forms in English and Spanish forms in Spanish"
+  }
+}

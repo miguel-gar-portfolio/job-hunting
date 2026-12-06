@@ -1,0 +1,3 @@
+date_applied,company,role,location,work_mode,channel,salary_asked,cv_sent,status,link,notes
+2026-01-15,Example Analytics,Data Scientist,[city],Hybrid,LinkedIn Easy Apply,45000-50000 EUR,CV_EN.pdf,Rejected (2026-01-29),https://example.com/jobs/1,"Example row: rejection after a screening call."
+2026-02-03,Sample Bank,Junior Data Analyst,[city],On-site,Company careers site,[salary],CV_EN.pdf,In process (interview 2026-02-18),https://example.com/jobs/2,"Example row: application still in progress."

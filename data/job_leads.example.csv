@@ -1,0 +1,3 @@
+id,date_found,posted_date,company,role,location,country,work_mode,language_required,experience_required,salary,source,link,fit,fit_reason,sponsorship,status,notes
+1,2026-01-10,2026-01-08,Example Analytics,Data Scientist,[city],[country],Hybrid,English,[years required],[salary range],LinkedIn,https://example.com/jobs/1,strong,"Matches the Python and forecasting skills in the profile",not needed,new,"Example row: verified full description before marking new."
+2,2026-01-12,unknown,Sample Bank,Junior Data Analyst,[city],[country],On-site,English,[years required],not stated,company careers site,https://example.com/jobs/2,semi-good,"Some skills match; SQL depth to confirm",not needed,unverified,"Example row: description not yet verified."
