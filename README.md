@@ -11,7 +11,6 @@ Anyone can improve the roles, tools and templates. Personal data never goes in t
 - `agent/roles/`: one file per role (team leader, job searcher, application filler, CV tailor, cover letter writer, response tracker).
 - `data/*.example.*`: templates for the private data files. Copy them and fill them in locally.
 - `templates/`: sample ATS-ready CV, cover letter, and resignation letter, with placeholders.
-- `autofill/`: a helper for filling application forms.
 - `tools/candidatures_app.py`: a small app for editing the applications file.
 
 ## Getting started

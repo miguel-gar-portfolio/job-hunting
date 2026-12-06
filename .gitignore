@@ -8,7 +8,6 @@ data/profile.json
 data/applications.csv
 data/job_leads.csv
 data/salary_expectations.md
-autofill/profile.local.json
 CV/
 CL/
 self-analysis/

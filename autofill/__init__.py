@@ -1,2 +1,0 @@
-"""Job application autofill helper."""
-

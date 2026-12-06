@@ -6,7 +6,7 @@ Thank you for helping improve this job-hunting team. The repository holds the ag
 
 - **Agent roles** (`agent/roles/`): clearer rules, better checks, safer steps.
 - **Team plan** (`agent/team_plan.md`): the flow between roles.
-- **Tools** (`tools/`, `autofill/`): bug fixes and small features.
+- **Tools** (`tools/`): bug fixes and small features.
 - **Templates** (`templates/`, `data/*.example.*`): clearer samples and placeholders.
 - **Documentation** (`README.md`, this file).
 
